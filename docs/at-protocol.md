@@ -2,7 +2,7 @@
 
 [Documentation index](README.md) | [Architecture](architecture.md)
 
-Exploration for [#68](https://github.com/mbianchidev/every-music/issues/68),
+Exploration for [#68](https://github.com/synctune-music/every-music/issues/68),
 based on the official specifications read on 2026-11-14.
 **Recommendation: add an explicit, opt-in public federation adapter later;
 do not replace the current private application with public AT repositories.**

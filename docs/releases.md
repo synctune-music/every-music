@@ -99,7 +99,7 @@ override malware warnings, or bypass managed-device policy.
 
 ## Obtain CI bundles
 
-The [Every.music CI workflow](https://github.com/mbianchidev/every-music/actions/workflows/ci.yml)
+The [Every.music CI workflow](https://github.com/synctune-music/every-music/actions/workflows/ci.yml)
 runs desktop packaging on manual dispatch or `v*` tags, not ordinary pull requests.
 A maintainer may manually select the intended branch and supply `api_base_url`;
 otherwise the `DESKTOP_API_BASE_URL` repository variable is required.
@@ -120,7 +120,7 @@ node --test scripts/test/release.test.mjs
 
 ## Mobile development packages
 
-The [Mobile packages workflow](https://github.com/mbianchidev/every-music/actions/workflows/mobile.yml)
+The [Mobile packages workflow](https://github.com/synctune-music/every-music/actions/workflows/mobile.yml)
 runs on manual dispatch or `v*` tags, not on pull requests. Dispatch it on the
 intended branch, choose `all`, `android`, or `ios`, and supply `api_base_url`
 unless the `MOBILE_API_BASE_URL` or `DESKTOP_API_BASE_URL` repository variable is

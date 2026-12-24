@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "Every.music desktop client"
 authors = ["Every.music contributors"]
 license = "Apache-2.0"
-repository = "https://github.com/mbianchidev/every-music"
+repository = "https://github.com/synctune-music/every-music"
 edition = "2021"
 rust-version = "1.77.2"
 

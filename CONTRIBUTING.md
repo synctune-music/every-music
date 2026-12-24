@@ -2,10 +2,10 @@
 
 Bug reports, documentation improvements, accessibility fixes, tests, and focused
 features are welcome. Read the [Code of Conduct](CODE_OF_CONDUCT.md) and search
-[existing issues](https://github.com/mbianchidev/every-music/issues) first.
+[existing issues](https://github.com/synctune-music/every-music/issues) first.
 
-Use the [bug report](https://github.com/mbianchidev/every-music/issues/new?template=bug_report.md)
-or [feature request](https://github.com/mbianchidev/every-music/issues/new?template=feature_request.md)
+Use the [bug report](https://github.com/synctune-music/every-music/issues/new?template=bug_report.md)
+or [feature request](https://github.com/synctune-music/every-music/issues/new?template=feature_request.md)
 template. Describe expected and actual behavior, reproduction steps, relevant
 versions, and sanitized logs. Discuss substantial changes before implementation.
 Do not include real account data, credentials, or private screenshots.

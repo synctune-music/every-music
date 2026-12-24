@@ -11,7 +11,7 @@ export const LEGAL_PAGES = {
   cookies: ['summary', 'session', 'local', 'cache', 'third', 'control'],
   terms: ['agreement', 'eligibility', 'account', 'content', 'conduct', 'messaging', 'moderation', 'availability', 'liability', 'termination', 'changes', 'law'],
 };
-const SOURCE_URL = 'https://github.com/mbianchidev/every-music';
+const SOURCE_URL = 'https://github.com/synctune-music/every-music';
 
 // Bodies are plain text: blank lines separate paragraphs and "- " lines form a list.
 function Body({ text }) {

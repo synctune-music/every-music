@@ -1,8 +1,8 @@
 # Every.music
 
-[![CI](https://github.com/mbianchidev/every-music/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/mbianchidev/every-music/actions/workflows/ci.yml)
+[![CI](https://github.com/synctune-music/every-music/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/synctune-music/every-music/actions/workflows/ci.yml)
 
-[Quickstart](#quick-start-with-docker-compose) | [Documentation](docs/README.md) | [Build/download](docs/releases.md) | [Report a bug](https://github.com/mbianchidev/every-music/issues/new?template=bug_report.md) | [Roadmap](docs/main.md)
+[Quickstart](#quick-start-with-docker-compose) | [Documentation](docs/README.md) | [Build/download](docs/releases.md) | [Report a bug](https://github.com/synctune-music/every-music/issues/new?template=bug_report.md) | [Roadmap](docs/main.md)
 
 [![Every.music feed in the Dark theme with a keyword search, one active filter, a promoted call, synthetic open calls, and the full navigation](docs/images/every-music-feed.png)](docs/images/every-music-feed.png)
 
@@ -28,7 +28,7 @@ Every.music is a self-hosted application for musicians looking for band members 
 You need Git with GitHub SSH access for the clone command, a running Docker engine with Compose v2, and working authenticated SMTP credentials for account verification and password resets. Host installations of Node.js, PostgreSQL, and Rust are not needed for this setup. Commands below use a POSIX shell.
 
 ```bash
-git clone git@github.com:mbianchidev/every-music.git
+git clone git@github.com:synctune-music/every-music.git
 cd every-music
 cp .env.example .env
 ```
@@ -171,7 +171,7 @@ for setup and review expectations, the [Code of Conduct](CODE_OF_CONDUCT.md) for
 participation/reporting, and [ACCESSIBILITY.md](ACCESSIBILITY.md) for UI changes.
 Coding agents must read [AGENTS.md](AGENTS.md).
 
-[Report a bug](https://github.com/mbianchidev/every-music/issues/new?template=bug_report.md) or [propose a feature](https://github.com/mbianchidev/every-music/issues/new?template=feature_request.md) using the existing issue templates.
+[Report a bug](https://github.com/synctune-music/every-music/issues/new?template=bug_report.md) or [propose a feature](https://github.com/synctune-music/every-music/issues/new?template=feature_request.md) using the existing issue templates.
 
 ## Security
 
