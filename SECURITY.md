@@ -13,7 +13,7 @@ Security fixes are provided for the latest release on `master`.
 
 Do not open a public issue for a suspected vulnerability.
 
-Use [GitHub private vulnerability reporting](https://github.com/mbianchidev/every-music/security/advisories/new) and include:
+Use [GitHub private vulnerability reporting](https://github.com/synctune-music/every-music/security/advisories/new) and include:
 
 - affected version or commit
 - reproduction steps or proof of concept

@@ -113,7 +113,7 @@ screen-reader test matrix. Mobile and native accessibility remain platform
 release checks; browser layout checks alone do not establish native support.
 
 Report barriers through the existing
-[bug report template](https://github.com/mbianchidev/every-music/issues/new?template=bug_report.md),
+[bug report template](https://github.com/synctune-music/every-music/issues/new?template=bug_report.md),
 including the task, platform/browser, assistive technology and version, steps,
 and expected behavior. Use synthetic examples and sanitized screenshots.
 Use [SECURITY.md](SECURITY.md) instead if a report exposes a vulnerability.
