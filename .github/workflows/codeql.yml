@@ -14,8 +14,10 @@ name: "CodeQL Advanced"
 on:
   push:
     branches: [ "master" ]
+    paths-ignore: ['**/*.md']
   pull_request:
     branches: [ "master" ]
+    paths-ignore: ['**/*.md']
   schedule:
     - cron: '39 12 * * 1'
 
